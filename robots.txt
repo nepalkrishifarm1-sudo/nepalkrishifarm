@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nepalkrishifarm.com.np/sitemap.xml
